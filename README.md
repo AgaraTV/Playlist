@@ -172,28 +172,6 @@ http://193.47.62.41/hls/FRFRFRV.m3u8
 https://in-mc-vod.fancode.com/mumbai/139989_english_hls_f5611b4dbb10682_1ta-di_h264/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SailGP%20Vs%20SailGP.jpg" group-title="Sailing", SailGP Vs SailGP - SONYLIV PPV AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f6bfe7e7e20c80cb5593272463a69397:7de70b7e6a4f8b1bef9bbb8f0b5ae7fa
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/5niwkapwzy/out/v1/c6fd1fd921d848d6baee5355712b460d/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SailGP%20Vs%20SailGP.jpg" group-title="Sailing", SailGP Vs SailGP - TNT SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SailGP%20Vs%20SailGP.jpg" group-title="Sailing", SailGP Vs SailGP - TSN SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SailGP%20Vs%20SailGP.jpg" group-title="Sailing", SailGP Vs SailGP - SPOTV AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ec7ee27d83764e4b845c48cca31c8eef:9c0e4191203fccb0fde34ee29999129e
-https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SailGP%20Vs%20SailGP.jpg" group-title="Sailing", SailGP Vs SailGP - SONYLIV AQ ASIA
-https://sonydaimenew.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795995748~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a4ec25434fec02509e728f7f493ff59cab00e65f717f56780d4ce0f9e3b9e48
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Udinese%20Vs%20Fiorentina.jpg" group-title="Football", Udinese Vs Fiorentina - PARAMOUNT+ - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
