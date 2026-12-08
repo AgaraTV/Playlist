@@ -48,6 +48,92 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
+==================================================SPORT================================================
+#EXTINF:-1 tvg-id="t_sports_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-T-SPORTS-HD.png" group-title="Sports",T Sports HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/t_sports_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="sony_ten_1_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-SONY.SPORTS.1HD.png" group-title="Sports",Sony TEN 1 HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/sony_ten_1_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="sony_ten_2_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-SONY.SPORTS2.HD.png" group-title="Sports",Sony TEN 2 HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/sony_ten_2_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="sony_ten_3_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-SONY.SPORTS.3.png" group-title="Sports",Sony TEN 3 HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/sony_ten_3_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="sony_ten_5_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-SONY-SPORTS.5HD.png" group-title="Sports",Sony TEN 5 HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/sony_ten_5_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="star_sports_1_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-STAR.SPORTS1.HD.png" group-title="Sports",Star Sports 1 HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/star_sports_1_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="star_sports_2_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-STAR.SPORTS2.HD.png" group-title="Sports",Star Sports 2 HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/star_sports_2_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="star_sports_select_2_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-STAR.SPORTS.SEL.2.HD.png" group-title="Sports",Star Sports Select 2 HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/star_sports_select_2_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="star_sports_select_1_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-STAR.SPORTS-SEL1.HD.png" group-title="Sports",Star Sports Select 1 HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/star_sports_select_1_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="unite8_sports_2_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/mm-unite8-2.png" group-title="Sports",Unite8 Sports 2 HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/unite8_sports_2_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="bein_sports_1_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ASH-101.png" group-title="Sports",beIN Sports 1 HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/bein_sports_1_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="bein_sports_2_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/mm-bein2.png" group-title="Sports",beIN Sports 2 HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/bein_sports_2_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="sky_sports_cricket_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ASH-219.png" group-title="Sports",Sky Sports Cricket HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/sky_sports_cricket_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="star_sports_3" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-STAR-SPORTS.3.png" group-title="Sports",Star Sports 3
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/star_sports_3/index.m3u8
+
+#EXTINF:-1 tvg-id="eurosport_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-EUROSPORTS.HD.png" group-title="Sports",Eurosport HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/eurosport_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="a_sports_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-A.SPORTS.HD.png" group-title="Sports",A Sports HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/a_sports_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="t_sports_full_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-205.png" group-title="Sports",T Sports Full HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/t_sports_full_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="ten_cricket_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-222.png" group-title="Sports",Ten Cricket HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/ten_cricket_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="tnt_sports_2_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-218.png" group-title="Sports",TNT Sports 2 HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/tnt_sports_2_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="tnt_sports_3_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-223.png" group-title="Sports",TNT Sports 3 HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/tnt_sports_3_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="tnt_sports_4_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-227.png" group-title="Sports",TNT Sports 4 HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/tnt_sports_4_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="bein_sports_usa_hd" tvg-logo="" group-title="Sports",beIN Sports USA HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/bein_sports_usa_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="nbc_golf_hd" tvg-logo="" group-title="Sports",NBC Golf HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/nbc_golf_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="unite8_sports_1_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-UNITE8.1.HD.png" group-title="Sports",Unite8 Sports 1 HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/unite8_sports_1_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="willow_cricket_1_hd" tvg-logo="" group-title="Sports",Willow Cricket 1 HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/willow_cricket_1_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="sony_sports_4" tvg-logo="" group-title="Sports",Sony Sports 4
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/sony_sports_4/index.m3u8
+
+#EXTINF:-1 tvg-id="ssc_sports_1_hd" tvg-logo="" group-title="Sports",SSC Sports 1 HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/ssc_sports_1_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="ssc_sports_5_hd" tvg-logo="" group-title="Sports",SSC Sports 5 HD
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/ssc_sports_5_hd/index.m3u8
+
+
 
 =========================================NASIONAL===============================================================
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/VctG1k8f/INDOSIAR.png" group-title="TV NASIONAL🇲🇨",Indosiar Digital
