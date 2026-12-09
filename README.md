@@ -2,51 +2,65 @@
 #https://www.dropbox.com/scl/fi/4mrd5w5x0nsu3cov6jwjj/live.mp4?rlkey=lwjd7wdcs85sg4ysvdr24tlh4&st=qqcwpjpn&dl=1
 
 <===============================EVENT2===========================================>
-#EXTINF:-1 group-title="EVENT 08/DESEMBER/2026" tvg-logo="https://shorter.me/_bDcr", 15:30 WIB PSM vs Persik Kediri
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/95prV", 15:30 WIB Arema vs Malut United
+https://pul-tenm.gkykp.com/live/sd-1-4614447.m3u8?txSecret=5e6e6bc4b0ff8c16ad0eb77d6f31fae7&txTime=6B1A5F48
 
-#EXTINF:-1 group-title="EVENT 08/DESEMBER/2026" tvg-logo="https://shorter.me/_bDcr", 19:00 WIB Adhyaksa vs Persija
+#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/95prV", 15:30 WIB Arema vs Malut United
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
+https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
 
-#EXTINF:-1 group-title="EVENT 08/DESEMBER/2026" tvg-logo="https://shorter.me/_bDcr", 19:00 WIB Madura United vs Bali United
+#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/95prV", 15:30 WIB PSIM Yogyakarta vs PSS Sleman
+#EXTVLCOPT:http-origin=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+https://live.vivo155.com/live/sd-1-4614450.m3u8?txSecret=09389faf45e39e6f9fffeb757cfafad6&txTime=6B192332
+
+#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/95prV", 15:30 WIB PSIM Yogyakarta vs PSS Sleman
+https://pul-tenm.gkykp.com/live/sd-1-4614450.m3u8?txSecret=b067f646aed0635bca1b122b18b0c81a&txTime=6B1A5F48
+
+#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/95prV", 15:30 WIB PSIM Yogyakarta vs PSS Sleman
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
+https://live3979.zundrixmediapipeline.com/live/channel22.m3u8
+
+#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/95prV", 19:00 WIB Persebaya Surabaya vs Dewa United
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
+
+#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/95prV", 19:00 WIB Bhayangkara vs Garudayaksa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
 
 <================================================>
 
-#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/K2yDg", 00:45 WIB Villarreal vs Sabah
+#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/Jt3lg", 18:30 WIB Tampines Rovers vs Hồ Chí Minh
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=60dc08aae52f4c0b806a8e43f24a12c8:30d5b579966d822b215ec51a91d8a271
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 9; SM-A730F Build/PPR1.180610.011) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/96.0.4664.45 Mobile Safari/537.36
+https://ls-mp02stg.eo-edgefunctions7.com/out/v1/3170252e3fb0453085f2f4b0f8401a6b/manifest.mpd
+
+<================================================>
+
+#EXTINF:-1 group-title="EVENT 010/DESEMBER/2026" tvg-logo="https://shorter.me/UX54O", 00:45 WIB Real Betis vs Como
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
 
-#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/K2yDg", 03:00 WIB Bayern München vs Slavia Praha
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
-
-#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/K2yDg", 03:00 WIB Aston Villa vs PSG
+#EXTINF:-1 group-title="EVENT 010/DESEMBER/2026" tvg-logo="https://shorter.me/UX54O", 03:00 WIB Arsenal vs Real Madrid
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 
-#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/K2yDg", 03:00 WIB Manchester United vs RB Leipzig
+#EXTINF:-1 group-title="EVENT 010/DESEMBER/2026" tvg-logo="https://shorter.me/UX54O", 03:00 WIB Liverpool vs Porto
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-
-#EXTINF:-1 group-title="EVENT 09/DESEMBER/2026" tvg-logo="https://shorter.me/K2yDg", 03:00 WIB Barcelona vs Manchester City
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 ==================================================SPORT================================================
 #EXTINF:-1 tvg-id="t_sports_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-T-SPORTS-HD.png" group-title="Sports",T Sports HD
