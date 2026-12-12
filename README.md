@@ -688,16 +688,20 @@ http://cdn.nng.cloudns.us/live/m3u8/id/3f58825fe229a8i.m
 ======================================================================================================RBTV SPORTS
 ======================================================================================================================================================================
 =======================================================================================================================================================================
-
-
-=================================================RBTV SPORTS==========================================
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="2026 ACC Women's U19 Asia Cup", 🔴 [Live] United Arab Emirates U19 vs Nepal U19 • 2026 ACC Women's U19 Asia Cup (12:00 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fc540f8f279c09a2a3df1cbbfe82d7184.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F296c68ac5ad3ff621c10c6ebfb9954ca.png" group-title="A-League Australia", 🔴 [Live] Melbourne Victory vs Newcastle Jets • A-League Australia (15:40 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2302016.m3u8?sport=6&direct=1
+https://kokotv.my.id/inirbtv/live/4445398.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="AFF U19 Futsal 2026", 🔴 [Live]  Myanmar vs philippines • AFF U19 Futsal 2026 (16:20 WIB • 12/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://kokotv.my.id/inirbtv/live/4539558.m3u8?sport=1&direct=1
 
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="Afrasia Bank Mauritius Open Round 3", 🔴 [Live] Afrasia Bank Mauritius Open Round 3 • Afrasia Bank Mauritius Open Round 3 (15:30 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
@@ -706,19 +710,12 @@ https://kokotv.my.id/inirbtv/live/2302016.m3u8?sport=6&direct=1
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 https://kokotv.my.id/inirbtv/live/1981226.m3u8?sport=90&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="asean u16 girls futsal championship 2026", 🔴 [Live] thailand u16 vs indonesia u16 • asean u16 girls futsal championship 2026 (14:00 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fa8682c5040cd4fe49de209ec1c6b5625.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F3f9b91a5b3963a9380b6b9612093c598.png" group-title="Asia Basket", 🔴 [Live] Macao black bear vs Vanta Black Dragons • Asia Basket (17:00 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/4539678.m3u8?sport=1&direct=1
-
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fd6cb2502a7234b899e48b8cccddcaa0b.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fdb83b640883b4ea899e83f10e9906e5d.png" group-title="Asia Basket", 🔴 [Live] Thailand Siam Storm vs Manila Bay Titans • Asia Basket (15:00 WIB • 12/12/2026) - BG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2299233.m3u8?sport=2&direct=1
+https://kokotv.my.id/inirbtv/live/2299234.m3u8?sport=2&direct=1
 
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbaseball%2Fteam%2Fa83bdd91c936c745bcf96817e5669d4e.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbaseball%2Fteam%2F5d0ccbef32e1f413752a6a8ac482f2df.png" group-title="Australian Baseball League", 🔴 [Live] Brisbane vs Sydney • Australian Baseball League (15:00 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
@@ -734,19 +731,33 @@ https://kokotv.my.id/inirbtv/live/2298337.m3u8?sport=4&direct=1
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 https://kokotv.my.id/inirbtv/live/2298338.m3u8?sport=4&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fd8df78ff3d3b135144b73fa48dc888fe.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Ffd8b5d2b0939560d71ff06fa78b522a3.png" group-title="B.League", 🔴 [Live] Nagasaki verka vs Shiga • B.League (14:05 WIB • 12/12/2026) - BG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2298216.m3u8?sport=2&direct=1
-
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F89b38d35baabff51bf0bee892f9df289.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Faa09422ff0a12b45e53cf5ded9477875.png" group-title="B.League", 🔴 [Live] Alvark Tokyo vs Levanga Hokkaido • B.League (15:05 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 https://kokotv.my.id/inirbtv/live/2298222.m3u8?sport=2&direct=1
+
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F24080d2818e83e2d82c7a72f02db0ace.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F1ffaffb3d06bd77e8ced734571675f17.png" group-title="B.League", 🔴 [Live] Hiroshima vs SeaHorses Mikawa • B.League (16:05 WIB • 12/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://kokotv.my.id/inirbtv/live/2298226.m3u8?sport=2&direct=1
+
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F378c8ef97561b41d16ed470f3c00806a.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fb99c6c65b9f824ea0457ae5f4e04763b.png" group-title="Basketbol Super Ligi", 🔴 [Live] Rino SP Ankara vs Fenerbahce • Basketbol Super Ligi (17:00 WIB • 12/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://kokotv.my.id/inirbtv/live/2298227.m3u8?sport=2&direct=1
+
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="BWF World Tour", 🔴 [Live] SF 2 • BWF World Tour (16:00 WIB • 12/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://kokotv.my.id/inirbtv/live/2301606.m3u8?sport=12&direct=1
 
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="CelcomDigi STL 2026 GP NS", 🔴 [Live] QF 1 • CelcomDigi STL 2026 GP NS (13:30 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
@@ -755,33 +766,61 @@ https://kokotv.my.id/inirbtv/live/2298222.m3u8?sport=2&direct=1
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 https://kokotv.my.id/inirbtv/live/1981229.m3u8?sport=90&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="Challenger PGA Tour of Australasia-Golf", 🔴 [Live] Challenger PGA Tour of Australasia-Golf • Challenger PGA Tour of Australasia-Golf (12:00 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="CelcomDigi STL 2026 GP NS", 🔴 [Live] QF 2 • CelcomDigi STL 2026 GP NS (15:00 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/1981201.m3u8?sport=90&direct=1
+https://kokotv.my.id/inirbtv/live/1981230.m3u8?sport=90&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Fbasketball%2Fteam%2F6edf81c56f2ed2c70d725e5815e06d6e.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Fbasketball%2Fteam%2F01bfebd24a9a4e4c8d27e4a3902c0833.png" group-title="China CBA Development League", 🔴 [Live] Xinjiang Flying Tigers Reserves vs Guangzhou Long-Lions Reserves • China CBA Development League (15:00 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Fbasketball%2Fteam%2Fn563b238e9b7b34cb5fd08a456bd05b11.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Fbasketball%2Fteam%2F1736256b30a92f7ab80411509e3e3fbd.png" group-title="China CBA Development League", 🔴 [Live] Cadangan Naga Jiangsu vs Shanxi Brave Dragons Reserves • China CBA Development League (16:00 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2298221.m3u8?sport=2&direct=1
+https://kokotv.my.id/inirbtv/live/2298225.m3u8?sport=2&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F05160cc9c217d7bc9677133fb04cd8fc.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Ff7838d3a287e5d5dde6f99950fa0f1c8.png" group-title="China Taipei Professional Basketball League", 🔴 [Live] New Taipei CTBC DEA vs Taoyuan Leopards • China Taipei Professional Basketball League (13:30 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F19d2c84023dac78f0480845e807a3952.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F8f0100ab7a9982b83311a38d9bc4386b.png" group-title="China CBA Development League", 🔴 [Live] Shanghai Sharks Reserves vs Zhejiang Golden Bulls Reserves • China CBA Development League (17:00 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2298213.m3u8?sport=2&direct=1
+https://kokotv.my.id/inirbtv/live/2298231.m3u8?sport=2&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fb9a8bb5fab1ed36528b8fcf4739d6e3c.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ff03bc0b4b3be01fd4aaf228f1d17b943.png" group-title="Indo D4", 🔴 [Live] Persika Karanganyar vs Persiba Bantul • Indo D4 (15:30 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Fbasketball%2Fteam%2F897e81104f764a69fe9f3b8ac5b39b65.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Fbasketball%2Fteam%2Fne7b2499070b32207e00a2953b79275fe.png" group-title="China CBA Development League", 🔴 [Live] Liaoning Flying Leopards Reserves vs Beijing Konggu Reserves • China CBA Development League (17:00 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/4539610.m3u8?sport=1&direct=1
+https://kokotv.my.id/inirbtv/live/2298230.m3u8?sport=2&direct=1
+
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F05ff79e6f007e38007cb5b9ace79aade.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fad10bafc8f9a99fc69c0f52a5f4fecc6.png" group-title="China Taipei P League", 🔴 [Live] Yankey Ark vs Tainan TSG GhostHawks • China Taipei P League (16:00 WIB • 12/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://kokotv.my.id/inirbtv/live/2300856.m3u8?sport=2&direct=1
+
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ff8cc5a94ac74127ece813ad58c5ee86e.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fedb016215c1dc0c5f02e02ec350f44aa.png" group-title="Divisi Primer Andorra", 🔴 [Live] Casa de Portugal Andorra vs FC Santa Coloma • Divisi Primer Andorra (17:00 WIB • 12/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://kokotv.my.id/inirbtv/live/4493522.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/f320afb71a9a48c49ead69a2160a92e4.png" group-title="East Asia Super League", 🔴 [Live] Fubon Braves vs Hao Jun • East Asia Super League (16:00 WIB • 12/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://kokotv.my.id/inirbtv/live/2301526.m3u8?sport=2&direct=1
+
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="FIS Ski Jumping-Ski jumping", 🔴 [Live] FIS Ski Jumping-Ski jumping • FIS Ski Jumping-Ski jumping (16:05 WIB • 12/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://kokotv.my.id/inirbtv/live/1981220.m3u8?sport=90&direct=1
 
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fcf874342c7bd44f351c9d502674f94b8.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F396212cec58063c981402b3f7b63a8fe.png" group-title="Indo D4", 🔴 [Live] Gresik United vs Persibo Bojonegoro • Indo D4 (15:30 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
@@ -790,26 +829,19 @@ https://kokotv.my.id/inirbtv/live/4539610.m3u8?sport=1&direct=1
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 https://kokotv.my.id/inirbtv/live/4539611.m3u8?sport=1&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F8ee8a29b0550647780c18c97e994e972.jpg&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F166b32c4c454c26a1ade7e27414d5b84.png" group-title="Indonesian Women's Liga 1", 🔴 [Live] Persija Jakarta (w) vs Garudayaksa (W) • Indonesian Women's Liga 1 (15:00 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fb9a8bb5fab1ed36528b8fcf4739d6e3c.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ff03bc0b4b3be01fd4aaf228f1d17b943.png" group-title="Indo D4", 🔴 [Live] Persika Karanganyar vs Persiba Bantul • Indo D4 (16:05 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/4539607.m3u8?sport=1&direct=1
+https://kokotv.my.id/inirbtv/live/4539610.m3u8?sport=1&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F9adc8e5768f7787b81ad366fed7b5edd.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fe94f441698752284a7b2f6c37ea3aee6.png" group-title="KBL", 🔴 [Live] Seoul Samsung Thunders vs Wonju Dongbu Promy • KBL (14:30 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Fbasketball%2Fteam%2Fbad75919cdda442884b16a9ac990dc42.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Fbasketball%2Fteam%2Ff3abae6aed6bbdb42fa2fdafe0d43000.png" group-title="Japan Women's Basketball League", 🔴 [Live] Hitachi Hitech Cougars Women vs Toyota Sunshine Rabbits Women • Japan Women's Basketball League (16:00 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2298217.m3u8?sport=2&direct=1
-
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="KIATPETCH SUPER FIGHT 2026 Ep.49", 🔴 [Live] KIATPETCH SUPER FIGHT 2026 Ep.49 • KIATPETCH SUPER FIGHT 2026 Ep.49 (14:20 WIB • 12/12/2026) - BG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2301658.m3u8?sport=14&direct=1
+https://kokotv.my.id/inirbtv/live/2298224.m3u8?sport=2&direct=1
 
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F320ff18ba51acdf34c92311dec8186a7.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ff73c1ea9dfcd122654135c3c80d2d2be.png" group-title="Liga 1 Indonesia", 🔴 [Live] Madura United vs Isenmulang Kalteng • Liga 1 Indonesia (15:30 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
@@ -832,54 +864,40 @@ https://kokotv.my.id/inirbtv/live/4501016.m3u8?sport=1&direct=1
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 https://kokotv.my.id/inirbtv/live/4501694.m3u8?sport=1&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F91008a96b5de8c75376d17057f89890e.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F2a8adb34e764602183a7bee8f51726e4.png" group-title="Liga J1 Jepang", 🔴 [Live] Gamba Osaka vs Tokyo Verdy • Liga J1 Jepang (14:00 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fv2%2Fteam%2F0e050cd487f87c334e0503216b46c475.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fv2%2Fteam%2Fa938d13ebe03b7cf6e0e13e5b0d77d4f.png" group-title="Liga Big Bash", 🔴 [Live] Melbourne Renegades vs Perth Scorchers • Liga Big Bash (16:50 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/4432405.m3u8?sport=1&direct=1
+https://kokotv.my.id/inirbtv/live/2298353.m3u8?sport=6&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="Liga Nusantara 2026/27", 🔴 [Live] persinga ngawi vs PERSIBANGGA Purbalingga • Liga Nusantara 2026/27 (15:30 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ff5564d465c79e1d82f69a3cd887c50b8.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fc6c5bb133999f12570e9c2dd4b1d69a6.png" group-title="Liga II Rumania", 🔴 [Live] AFC Metalul Buzau vs CSM Resita • Liga II Rumania (17:00 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/4539796.m3u8?sport=1&direct=1
+https://kokotv.my.id/inirbtv/live/4456390.m3u8?sport=1&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F658bb260bf2d0692e2cfdd34f68c9a82.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F16c2d7a61e2b6829ac8d3912b4e5357d.png" group-title="Liga Sepak Bola Mulan Wanita", 🔴 [Live] Valkyrie Women vs New Taipei W • Liga Sepak Bola Mulan Wanita (14:00 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fd1bba4fe3e0e715cf55d89f74aa65bd2.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F3325b113293eb88e285eee071941783f.png" group-title="Liga Nasional", 🔴 [Live] Yadanarbon vs Sagaing • Liga Nasional (16:00 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/4514871.m3u8?sport=1&direct=1
+https://kokotv.my.id/inirbtv/live/4500665.m3u8?sport=1&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F8db3bf45c485cacf4f4709fd26a79f74.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F0559cb372d75e23616ffdac20aedef84.png" group-title="Liga Sepak Bola Mulan Wanita", 🔴 [Live] Taichung Blue W vs Taichung Sakura Women • Liga Sepak Bola Mulan Wanita (14:30 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Fbasketball%2Fteam%2F7dc503c0f46dcfa1ad5505cb13f7adca.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Fbasketball%2Fteam%2F1a8e0639360a40708af5841d2bede440.png" group-title="Liga Nasional Wanita", 🔴 [Live] Sportul Bucuresti Women vs Cluj Napoca W • Liga Nasional Wanita (17:00 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/4514857.m3u8?sport=1&direct=1
+https://kokotv.my.id/inirbtv/live/2298228.m3u8?sport=2&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F0140309239d885f833152e3d74abcf13.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F15fee5d20bdecb9b5014d585f19771ae.png" group-title="Liga Sepak Bola Mulan Wanita", 🔴 [Live] Hualien W vs Taipei Bear W • Liga Sepak Bola Mulan Wanita (15:00 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F66b3836d1ca52c4aa07cecac8ae89f35.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F3ab85cf20a3ed001a60a9fcd8ec09afe.png" group-title="Liga Super Malaysia", 🔴 [Live] Penang FA vs Johor Darul Ta'zim • Liga Super Malaysia (15:45 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/4514856.m3u8?sport=1&direct=1
-
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fffbed3f08e379e5d77277e44ab151d45.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F4eb153846eef1e315c0ed95fd7cf0edf.png" group-title="Liga Sepak Bola Mulan Wanita", 🔴 [Live] Kaohsiung W vs Sunny Bank Athletic Club Taipei Women • Liga Sepak Bola Mulan Wanita (15:00 WIB • 12/12/2026) - BG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/4514859.m3u8?sport=1&direct=1
-
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="National Women's Futsal Championship 2026", 🔴 [Live] Ho Chi Minh City vs Thai Son Nam Ho Chi Minh City • National Women's Futsal Championship 2026 (15:00 WIB • 12/12/2026) - BG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/4539794.m3u8?sport=1&direct=1
+https://kokotv.my.id/inirbtv/live/4455094.m3u8?sport=1&direct=1
 
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fa3e62896b5527f484737bb607aaaae98.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F5bb229debebf925ddf93351301f54b40.png" group-title="NBL Australia", 🔴 [Live] Melbourne United vs Tasmania JackJumpers • NBL Australia (15:30 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
@@ -895,40 +913,12 @@ https://kokotv.my.id/inirbtv/live/2298223.m3u8?sport=2&direct=1
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 https://kokotv.my.id/inirbtv/live/2302026.m3u8?sport=13&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="UCC Kickstriking Bout", 🔴 [Live] Amin Guliyev vs Yusuf Polat • UCC Kickstriking Bout (12:00 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="Premier Padel", 🔴 [Live] Barcelona Finals SF Day • Premier Padel (17:00 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2301657.m3u8?sport=14&direct=1
-
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fd183acf4e1500de34a9bb72ff77f2ecc.jpg&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F775fb8eca2172951b0f3d904cabfd337.png" group-title="V.League 2", 🔴 [Live] Bong đa Hue vs Lam Dong • V.League 2 (15:00 WIB • 12/12/2026) - BG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/4501013.m3u8?sport=1&direct=1
-
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="Viet Nam Padel Open – Heineken Cup 2026", 🔴 [Live] Viet Nam Padel Open – Heineken Cup 2026 vs Day 1 - Part 2 • Viet Nam Padel Open – Heineken Cup 2026 (12:30 WIB • 12/12/2026) - BG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2301583.m3u8?sport=3&direct=1
-
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fvolleyball%2Fteam%2Feadd99bb3d03bd80c6204376501542ff.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fvolleyball%2Fteam%2F890cd7399f4d00edc1f37cae88054b38.png" group-title="Volleyball League Women", 🔴 [Live] IBK W vs AI Peppers Women • Volleyball League Women (14:00 WIB • 12/12/2026) - BG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2298667.m3u8?sport=13&direct=1
-
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="VTL 2027", 🔴 [Live]  W Supreme vs Khon Kaen Star • VTL 2027 (11:50 WIB • 12/12/2026) - BG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2301622.m3u8?sport=13&direct=1
+https://kokotv.my.id/inirbtv/live/2301585.m3u8?sport=3&direct=1
 
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="VTL 2027", 🔴 [Live]  M Mueang Phon vs 3M Film • VTL 2027 (14:50 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
@@ -937,12 +927,12 @@ https://kokotv.my.id/inirbtv/live/2301622.m3u8?sport=13&direct=1
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 https://kokotv.my.id/inirbtv/live/2301623.m3u8?sport=13&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F05f159d631f26c2eacca1c5f668c5902.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fb6fed6e49334561da4c04fa89498104d.png" group-title="WKBL Wanita", 🔴 [Live] S-Birds W vs Busan BNK Sum W • WKBL Wanita (14:00 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fbb0af557092493a7ef9f5f3f0590e13b.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F6d2cab607ba1b908c2c71225581b06ee.png" group-title="W-League", 🔴 [Live] Perth W vs Melbourne City W • W-League (16:00 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/2298214.m3u8?sport=2&direct=1
+https://kokotv.my.id/inirbtv/live/4515467.m3u8?sport=1&direct=1
 
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="Women's Test Cricket", 🔴 [Live] India vs South Africa • Women's Test Cricket (15:00 WIB • 12/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
@@ -951,41 +941,31 @@ https://kokotv.my.id/inirbtv/live/2298214.m3u8?sport=2&direct=1
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 https://kokotv.my.id/inirbtv/live/2302017.m3u8?sport=6&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fc540f8f279c09a2a3df1cbbfe82d7184.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F296c68ac5ad3ff621c10c6ebfb9954ca.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Melbourne Victory vs Newcastle Jets • A-League Australia (15:40 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="WTT 2026", 🔴 [Live] Quarter-finals Leg 2 vs WTT Finals Hong Kong 2026 • WTT 2026 (16:00 WIB • 12/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://kokotv.my.id/inirbtv/live/1981209.m3u8?sport=90&direct=1
+
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="UPCOMING EVENT", ⏳ [Upcoming] FBA vs BRAVEHEARTS • FIBA Women Basketball League Africa 2026 | Group Phase (17:30 WIB • 12/12/2026) - BG
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F66b3836d1ca52c4aa07cecac8ae89f35.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F3ab85cf20a3ed001a60a9fcd8ec09afe.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Penang FA vs Johor Darul Ta'zim • Liga Super Malaysia (15:45 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F228386b1b704899dc028000dbd27cac1.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F0d3eabc5ecaf407ef8dc5cae3840930d.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Sivasspor vs Fatih Karagumruk • Liga Pertama Turki (17:30 WIB • 12/12/2026) - BG
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="UPCOMING EVENT", ⏳ [Upcoming] SF 2 • BWF World Tour (16:00 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F8c04d7e93c287878ef0ddc9f8d214491.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F33e85da76004bba7d123e7749b69e5b2.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Keciorengucu vs Mardin 1969 Spor • Liga Pertama Turki (17:30 WIB • 12/12/2026) - BG
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fn563b238e9b7b34cb5fd08a456bd05b11.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F1736256b30a92f7ab80411509e3e3fbd.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Cadangan Naga Jiangsu vs Shanxi Brave Dragons Reserves • China CBA Development League (16:00 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fefbe4614ffca44e69ea190871c3d00ad.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F483f6ade158f44eb24849b6076377355.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Erzurum BB vs Kasimpasa • Liga Super Turki (17:30 WIB • 12/12/2026) - BG
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F05ff79e6f007e38007cb5b9ace79aade.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fad10bafc8f9a99fc69c0f52a5f4fecc6.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Yankey Ark vs Tainan TSG GhostHawks • China Taipei P League (16:00 WIB • 12/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F03491477df0be4052e5d93e4b0295a0a.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F079bdbf302d4831bbbd8d623d25f27ff.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Sadarakpat vs Shirak • Liga Utama Armenia (17:30 WIB • 12/12/2026) - BG
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
 
-#EXTINF:-1 tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/team/f320afb71a9a48c49ead69a2160a92e4.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Fubon Braves vs Hao Jun • East Asia Super League (16:00 WIB • 12/12/2026) - BG
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Fbad75919cdda442884b16a9ac990dc42.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2Ff3abae6aed6bbdb42fa2fdafe0d43000.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Hitachi Hitech Cougars Women vs Toyota Sunshine Rabbits Women • Japan Women's Basketball League (16:00 WIB • 12/12/2026) - BG
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
+=================================================RBTV SPORTS==========================================
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fd1bba4fe3e0e715cf55d89f74aa65bd2.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F3325b113293eb88e285eee071941783f.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Yadanarbon vs Sagaing • Liga Nasional (16:00 WIB • 12/12/2026) - BG
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
-
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fbb0af557092493a7ef9f5f3f0590e13b.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F6d2cab607ba1b908c2c71225581b06ee.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Perth W vs Melbourne City W • W-League (16:00 WIB • 12/12/2026) - BG
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
-
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="UPCOMING EVENT", ⏳ [Upcoming] Quarter-finals Leg 2 vs WTT Finals Hong Kong 2026 • WTT 2026 (16:00 WIB • 12/12/2026) - BG
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
-
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F24080d2818e83e2d82c7a72f02db0ace.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F1ffaffb3d06bd77e8ced734571675f17.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Hiroshima vs SeaHorses Mikawa • B.League (16:05 WIB • 12/12/2026) - BG
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
-
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="UPCOMING EVENT", ⏳ [Upcoming] FIS Ski Jumping-Ski jumping • FIS Ski Jumping-Ski jumping (16:05 WIB • 12/12/2026) - BG
-https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/upcoming.mp4
 
 ==================================================================================================================================
 ==================================================================================================================================
