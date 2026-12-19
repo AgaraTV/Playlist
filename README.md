@@ -671,13 +671,6 @@ http://cdn.nng.cloudns.us/live/m3u8/id/3f58825fe229a8i.m
 ======================================================================================================================================================================
 =======================================================================================================================================================================
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="Alpine Skiing", 🔴 [Live] W Super-G: St. Moritz • Alpine Skiing (16:30 WIB • 19/12/2026) - BG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://kokotv.my.id/inirbtv/live/1981317.m3u8?sport=90&direct=1
-
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F173245429c5073695d663f9e40fb7c58.jpg&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Fbasketball%2Fteam%2F07e6508d18e168d071aeccbebc46b79a.png" group-title="Basketbol Super Ligi", 🔴 [Live] Socar Spor vs Pinar Karsiyaka • Basketbol Super Ligi (19:30 WIB • 19/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
@@ -741,6 +734,13 @@ https://kokotv.my.id/inirbtv/live/4520015.m3u8?sport=1&direct=1
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 https://kokotv.my.id/inirbtv/live/2305832.m3u8?sport=13&direct=1
 
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Flinlogo%2Fres%2Fimage%2Fdata%2FzsFEf75k-GnU76kZq.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Flinlogo%2Fres%2Fimage%2Fdata%2FY36gY1Pq-fJh3a2Mf.png" group-title="Kejuaraan Rugby United", 🔴 [Live] Zebre vs Benetton • Kejuaraan Rugby United (20:30 WIB • 19/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://kokotv.my.id/inirbtv/live/2306399.m3u8?sport=8&direct=1
+
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F360f9f49de8244c09f74f32c5df6d548.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F0747bed6010b493bbb243d7aaeb7e4a0.png" group-title="La Liga", 🔴 [Live] Sevilla FC vs Racing Santander • La Liga (20:00 WIB • 19/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
@@ -775,6 +775,13 @@ https://kokotv.my.id/inirbtv/live/4501039.m3u8?sport=1&direct=1
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 https://kokotv.my.id/inirbtv/live/4501668.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fc1f5fc925ced9ce12b94f8ee1d95db44.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ff3606d5c43855f0a2f5ae2c32f207b0d.png" group-title="Liga 2", 🔴 [Live] Persiraja Banda Aceh vs PSMS Medan • Liga 2 (20:30 WIB • 19/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://kokotv.my.id/inirbtv/live/4501087.m3u8?sport=1&direct=1
 
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ffe12e86ba67a43baed4f8aee53903743.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F6cc89f047baae7e8a28b6956014475ae.png" group-title="Liga 2 Thailand", 🔴 [Live] Nakhon Pathom vs Khonkaen Utd • Liga 2 Thailand (19:00 WIB • 19/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
@@ -1000,6 +1007,48 @@ https://kokotv.my.id/inirbtv/live/4434004.m3u8?sport=1&direct=1
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 https://kokotv.my.id/inirbtv/live/1981313.m3u8?sport=90&direct=1
 
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F3943f07012975465651e63b0b575cfde.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fd6bf9aa60b05c7719774f24c229a42cc.png" group-title="Serie C Italia", 🔴 [Live] ASD Alcione vs Juventus U23 • Serie C Italia (20:30 WIB • 19/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://kokotv.my.id/inirbtv/live/4460978.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fc57d78c8cdda6502abc9e7fb6a9adcf7.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F62a588b49f69c8d9b12eb069506f4146.png" group-title="Serie C Italia", 🔴 [Live] AC Trento vs Novara • Serie C Italia (20:30 WIB • 19/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://kokotv.my.id/inirbtv/live/4460981.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fe5b01d6e33eb37624bd8ea8e1a585d0b.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fd8c05f02f3ad2bb52a4c539e3453a30a.png" group-title="Serie C Italia", 🔴 [Live] US Pianese vs Spezia Calcio • Serie C Italia (20:30 WIB • 19/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://kokotv.my.id/inirbtv/live/4461628.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fc49681991fac9decc29a51a4727557a3.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F23d2ab283f32abd19288ebc20182c1d5.png" group-title="Serie C Italia", 🔴 [Live] Sassari Torres vs Vis Pesaro • Serie C Italia (20:30 WIB • 19/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://kokotv.my.id/inirbtv/live/4461629.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F488cf4038705fadaf6c7db920782aa89.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F478c25d465838f37af59cd190207e32a.png" group-title="Serie C Italia", 🔴 [Live] AS Sorrento Calcio vs Potenza  • Serie C Italia (20:30 WIB • 19/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://kokotv.my.id/inirbtv/live/4462215.m3u8?sport=1&direct=1
+
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F577367c8335fe6430a87b64cbd78eb49.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fa2eab75e37ee14b3ed50bb2b74036617.jpg" group-title="Serie C Italia", 🔴 [Live] Cosenza vs Barletta • Serie C Italia (20:30 WIB • 19/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://kokotv.my.id/inirbtv/live/4462217.m3u8?sport=1&direct=1
+
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F04c7e590f2591a9caaf2faacb9e3a060.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ff6645eef5427499a967b2472b7168226.png" group-title="Spanish Primera División RFEF", 🔴 [Live] Ponferradina vs Athletic Bilbao B • Spanish Primera División RFEF (19:00 WIB • 19/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
@@ -1027,6 +1076,13 @@ https://kokotv.my.id/inirbtv/live/2305291.m3u8?sport=2&direct=1
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 https://kokotv.my.id/inirbtv/live/2305302.m3u8?sport=2&direct=1
+
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Flinlogo%2Fres%2Fimage%2Fdata%2FvD4VyK86-bJiPz227.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Flinlogo%2Fres%2Fimage%2Fdata%2F4QoLGT86-4tp6GieH.png" group-title="Top 14", 🔴 [Live] Lyon vs RC Toulonnais • Top 14 (20:30 WIB • 19/12/2026) - BG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://www.rbtv77.com
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://kokotv.my.id/inirbtv/live/2306359.m3u8?sport=8&direct=1
 
 #EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="UCI Cyclo Cross World Cup", 🔴 [Live] Women's Elite: Antwerp - UCI Cyclo-cross World Cup 2026/27 • UCI Cyclo Cross World Cup (19:40 WIB • 19/12/2026) - BG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
@@ -1056,32 +1112,42 @@ https://kokotv.my.id/inirbtv/live/2308525.m3u8?sport=14&direct=1
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 https://kokotv.my.id/inirbtv/live/2308507.m3u8?sport=14&direct=1
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Flinlogo%2Fres%2Fimage%2Fdata%2FzsFEf75k-GnU76kZq.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Flinlogo%2Fres%2Fimage%2Fdata%2FY36gY1Pq-fJh3a2Mf.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Zebre vs Benetton • Kejuaraan Rugby United (20:30 WIB • 19/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Fvolleyball%2Fteam%2F5943244c39e7bc5f0cb9e916b1a7aec5.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Fvolleyball%2Fteam%2Fca050df2f851ef61e5d049d82014e7bb.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Zawiercie vs Al Ahly • Club World Championship (21:00 WIB • 19/12/2026) - BG
 https://kokotv.my.id/Videointro.php
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fc1f5fc925ced9ce12b94f8ee1d95db44.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ff3606d5c43855f0a2f5ae2c32f207b0d.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Persiraja Banda Aceh vs PSMS Medan • Liga 2 (20:30 WIB • 19/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/Foto/tivoratvevent.jpeg" group-title="UPCOMING EVENT", ⏳ [Upcoming] Kimi Antonelli vs From • Here: Imola (21:00 WIB • 19/12/2026) - BG
 https://kokotv.my.id/Videointro.php
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F3943f07012975465651e63b0b575cfde.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fd6bf9aa60b05c7719774f24c229a42cc.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] ASD Alcione vs Juventus U23 • Serie C Italia (20:30 WIB • 19/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2Fa568766c6a9883fa021d0469ec813dc2.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2Ff105da768299b0eece32a15bb3c30574.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Petrolul Ploiesti vs Voluntari • Liga I Rumania (21:00 WIB • 19/12/2026) - BG
 https://kokotv.my.id/Videointro.php
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fe5b01d6e33eb37624bd8ea8e1a585d0b.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fd8c05f02f3ad2bb52a4c539e3453a30a.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] US Pianese vs Spezia Calcio • Serie C Italia (20:30 WIB • 19/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2F178df2f7b70aa342f101f957d0c3144f.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2F8d44ba3c0bbe2a8f6535aa75e9867b38.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Amarante vs Chaves • Liga Segunda Portugal (21:00 WIB • 19/12/2026) - BG
 https://kokotv.my.id/Videointro.php
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fc49681991fac9decc29a51a4727557a3.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F23d2ab283f32abd19288ebc20182c1d5.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Sassari Torres vs Vis Pesaro • Serie C Italia (20:30 WIB • 19/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2F5abed6fc9ff0484fed2e54762eb4c73f.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2F3a628a345b4aefdab4111cf683ec36d6.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] NK Varazdin vs Lokomotiva Zagreb • Liga Sepakbola 1 Kroasia (21:00 WIB • 19/12/2026) - BG
 https://kokotv.my.id/Videointro.php
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2F488cf4038705fadaf6c7db920782aa89.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2F478c25d465838f37af59cd190207e32a.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] AS Sorrento Calcio vs Potenza  • Serie C Italia (20:30 WIB • 19/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Fvolleyball%2Fteam%2Fd57a92a24495b086c4dd5fd03438b870.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Fvolleyball%2Fteam%2F8e89b7e84901d3ee2e76406801bec95e.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Politechnika Lublin vs Verva Warszawa • PlusLiga (21:00 WIB • 19/12/2026) - BG
 https://kokotv.my.id/Videointro.php
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F577367c8335fe6430a87b64cbd78eb49.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fa2eab75e37ee14b3ed50bb2b74036617.jpg" group-title="UPCOMING EVENT", ⏳ [Upcoming] Cosenza vs Barletta • Serie C Italia (20:30 WIB • 19/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2F616bf242a532f72e970648f2ead423cf.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2F4bcaf303d62c48df9e94380c0d8981a2.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] U.S. Sassuolo Calcio vs Parma • Serie A (21:00 WIB • 19/12/2026) - BG
 https://kokotv.my.id/Videointro.php
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2Fc57d78c8cdda6502abc9e7fb6a9adcf7.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2F62a588b49f69c8d9b12eb069506f4146.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] AC Trento vs Novara • Serie C Italia (20:30 WIB • 19/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2F498ce1dc4289645db9437dcaf3cb4439.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2F5898771001e107f09662d4a57e5de9e0.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Padova vs Cesena • Serie B Italia (21:00 WIB • 19/12/2026) - BG
 https://kokotv.my.id/Videointro.php
 
-#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Flinlogo%2Fres%2Fimage%2Fdata%2FvD4VyK86-bJiPz227.png&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Flinlogo%2Fres%2Fimage%2Fdata%2F4QoLGT86-4tp6GieH.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Lyon vs RC Toulonnais • Top 14 (20:30 WIB • 19/12/2026) - BG
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2F32ea0f2d506ec8181164b8563387f7f0.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2F7ca5de14056c7290f6787e0943aa11ad.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Benevento vs Pisa • Serie B Italia (21:00 WIB • 19/12/2026) - BG
 https://kokotv.my.id/Videointro.php
+
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2F53c9353ae031916156eef52442da9fb9.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2Fc13f095393414a9222c9969362a07904.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Carrarese vs Avellino • Serie B Italia (21:00 WIB • 19/12/2026) - BG
+https://kokotv.my.id/Videointro.php
+
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2F00341629f46340bd928496510b3147f9.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2Fadf79e68db478e32f1a2b2fe39df4668.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Juve Stabia vs Mantova  • Serie B Italia (21:00 WIB • 19/12/2026) - BG
+https://kokotv.my.id/Videointro.php
+
+#EXTINF:-1 tvg-logo="https://kokotv.my.id/inirbtv/vs55.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2Faf68158e991ab635b8735937e8d529f7.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Ffootball%2Fteam%2Fd290c25a10a287144ecd5bc93183c967.png" group-title="UPCOMING EVENT", ⏳ [Upcoming] Vicenza vs Sudtirol • Serie B Italia (21:00 WIB • 19/12/2026) - BG
+https://kokotv.my.id/Videointro.php
+
 
 
 =================================================RBTV SPORTS==========================================
