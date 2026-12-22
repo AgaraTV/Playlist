@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pengumuman AlasTV</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+    body {
+      display: flex;
+      align-items: center;
+      background: #050b16;
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .ticker {
+      width: 100%;
+      overflow: hidden;
+      white-space: nowrap;
+      border-top: 2px solid #168cff;
+      border-bottom: 2px solid #168cff;
+      background: linear-gradient(90deg, #07172b, #102b4b, #07172b);
+      padding: 22px 0;
+      box-shadow: 0 0 22px rgba(0, 140, 255, .35);
+    }
+    .ticker span {
+      display: inline-block;
+      padding-left: 100%;
+      font-size: clamp(22px, 4vw, 42px);
+      font-weight: 700;
+      letter-spacing: .5px;
+      animation: jalan 32s linear infinite;
+      text-shadow: 0 0 10px rgba(80, 180, 255, .55);
+    }
+    @keyframes jalan {
+      from { transform: translateX(0); }
+      to { transform: translateX(-100%); }
+    }
+  </style>
+</head>
+<body>
+  <div class="ticker" role="status" aria-label="Pengumuman AlasTV">
+    <span>MOHON MAAF — Aplikasi AlasTV dan AgaraTV yang lama akan kami nonaktifkan tepatnya tanggal 31 Desember 2026. Silakan hubungi admin atau penyedia Anda untuk informasi selanjutnya. Terima kasih. &nbsp;&nbsp;&nbsp; • &nbsp;&nbsp;&nbsp;</span>
+  </div>
+</body>
+</html>
